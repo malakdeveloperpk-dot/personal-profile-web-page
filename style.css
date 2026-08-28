@@ -1,0 +1,236 @@
+/* ================================
+   Global Reset
+================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ================================
+   Body
+================================ */
+body {
+  min-height: 100vh;
+  padding: 40px 20px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+  color: #1f2937;
+  background-color: #f3f6fb;
+}
+/* ================================
+   Main Profile Card
+================================ */
+.profile-card {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+  overflow: hidden;
+}
+/* ================================
+   Profile Header
+================================ */
+.profile-header {
+  padding: 40px 35px;
+  text-align: center;
+  background: linear-gradient(135deg, #0f172a, #2563eb);
+  color: #ffffff;
+}
+/* ================================
+   Profile Image
+================================ */
+.avatar {
+  width: 250px;
+  height: 250px;
+  display: block;
+  margin: 0 auto 15px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #ffffff;
+  background-color: #ffffff;
+}
+/* ================================
+   Small Header Text
+================================ */
+.eyebrow {
+  margin-bottom: 6px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #bfdbfe;
+}
+/* ================================
+   Main Name
+================================ */
+.profile-header h1 {
+  margin-bottom: 8px;
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #ffffff;
+}
+/* ================================
+   Professional Role
+================================ */
+.role {
+  font-size: 1rem;
+  color: #dbeafe;
+}
+/* ================================
+   Sections
+================================ */
+.section {
+  padding: 35px 40px;
+  border-bottom: 1px solid #e5e7eb;
+}
+/* ================================
+   Section Headings
+================================ */
+.section h2 {
+  margin-bottom: 16px;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111827;
+}
+/* Blue line under heading */
+.section h2::after {
+  content: "";
+  display: block;
+  width: 45px;
+  height: 3px;
+  margin-top: 7px;
+  border-radius: 5px;
+  background-color: #2563eb;
+}
+/* ================================
+   Paragraphs
+================================ */
+.section p {
+  margin-bottom: 12px;
+  font-size: 1rem;
+  color: #4b5563;
+}
+/* ================================
+   Skills List
+================================ */
+.skills-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  padding: 0;
+  list-style: none;
+}
+/* ================================
+   Skill Items
+================================ */
+.skills-list li {
+  padding: 12px 15px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  background-color: #f8fafc;
+  color: #374151;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+/* Skill check mark */
+.skills-list li::before {
+  content: "✓";
+  margin-right: 8px;
+  color: #2563eb;
+  font-weight: 700;
+}
+/* Skill hover */
+.skills-list li:hover {
+  background-color: #eff6ff;
+  border-color: #93c5fd;
+  transform: translateY(-2px);
+}
+/* ================================
+   Contact Section
+================================ */
+#contact {
+  background-color: #f8fafc;
+}
+/* ================================
+   Contact Button
+================================ */
+.contact-link {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 10px 18px;
+  border-radius: 8px;
+  background-color: #2563eb;
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+/* Contact hover */
+.contact-link:hover {
+  background-color: #1d4ed8;
+  transform: translateY(-2px);
+}
+/* ================================
+   Footer
+================================ */
+.profile-footer {
+  padding: 20px;
+  text-align: center;
+  background-color: #ffffff;
+  color: #6b7280;
+  font-size: 0.9rem;
+  border-top: 1px solid #e5e7eb;
+}
+/* Make footer text centered */
+.profile-footer p {
+  margin: 0;
+  text-align: center;
+}
+/* ================================
+   Responsive Design
+================================ */
+@media (max-width: 650px) {
+  body {
+    padding: 20px 12px;
+  }
+  .profile-header {
+    padding: 35px 20px;
+  }
+  .avatar {
+    width: 70px;
+    height: 70px;
+  }
+  .profile-header h1 {
+    font-size: 2rem;
+  }
+  .section {
+    padding: 28px 22px;
+  }
+  .skills-list {
+    grid-template-columns: 1fr;
+  }
+}
+/* ================================
+   Small Mobile Screen
+================================ */
+@media (max-width: 400px) {
+  .profile-header h1 {
+    font-size: 1.8rem;
+  }
+  .role {
+    font-size: 0.9rem;
+  }
+  .section {
+    padding: 25px 18px;
+  }
+  .section p {
+    font-size: 0.95rem;
+  }
+}
